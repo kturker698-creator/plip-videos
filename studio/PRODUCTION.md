@@ -38,7 +38,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 |---|---|---|---|---|
 | 1 | Plip finds colors! | colours | grey meadow turns colourful | KMFntgLxZv4 |
 | 2 | Plip counts stars! | numbers 1-5, bedtime | night meadow | w-u02bY2RaE |
-| 3 | Plip builds a playground! | digger, dump truck, crane, teamwork | construction site | EP3ID |
+| 3 | Plip builds a playground! | digger, dump truck, crane, teamwork | construction site | tt1VLV8ff7A |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
