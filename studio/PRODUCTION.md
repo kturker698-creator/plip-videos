@@ -8,6 +8,15 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep2.py: episode 2. Best template: it imports draw.py and defines its own frame(c, t).
 - audio.py / audio2.py: numpy synth (marimba, bell, pluck, bass, effects) and the melodies of episodes 1 and 2.
 
+- ep3.py / audio3.py: episode 3. Reusable: digger(), truck(), crane(), tower(), slide(), cone(), helmet(), hero() (Plip with hard hat).
+
+## Franchise
+Plip & Friends is one brand with many worlds. The same friends try new jobs and places, so each world can become a mini series.
+Worlds: construction site (digger, dump truck, crane, road roller, cement mixer), fire station, farm and tractor, trains,
+space rocket, pirate ship, airport, race day, underwater, dinosaurs, bakery, vet, bedtime meadow.
+Rotate worlds. Bring vehicles and machines often, and return to a popular world with a new story. The channel is for all children.
+Vehicles are invented designs without logos or faces, and must not resemble known series.
+
 ## Format
 1080x1920, 30 fps, 30-45 s, H.264 + AAC, original music. Keep words above y=650 and inside 900 px width.
 Keep the main action between y=650 and y=1700. Music around -16 LUFS.
@@ -29,6 +38,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 |---|---|---|---|---|
 | 1 | Plip finds colors! | colours | grey meadow turns colourful | KMFntgLxZv4 |
 | 2 | Plip counts stars! | numbers 1-5, bedtime | night meadow | w-u02bY2RaE |
+| 3 | Plip builds a playground! | digger, dump truck, crane, teamwork | construction site | EP3ID |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
