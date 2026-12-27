@@ -1,0 +1,37 @@
+# Plip & Friends: how an episode is made
+
+YouTube channel: Plip & Friends (@PlipAndFriendsKids), id UC06nHLc62yH7GbU7rsw_JXA.
+Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
+
+## Files
+- draw.py: characters (plip, berry, duck, frog, whale), hills, pond, flowers, word(), easing. Also episode 1.
+- ep2.py: episode 2. Best template: it imports draw.py and defines its own frame(c, t).
+- audio.py / audio2.py: numpy synth (marimba, bell, pluck, bass, effects) and the melodies of episodes 1 and 2.
+
+## Format
+1080x1920, 30 fps, 30-45 s, H.264 + AAC, original music. Keep words above y=650 and inside 900 px width.
+Keep the main action between y=650 and y=1700. Music around -16 LUFS.
+
+## Steps
+1. pip install --break-system-packages cairocffi numpy. Font: Comic Relief (check with fc-list).
+2. Pick a new idea. Every episode needs its own story, setting, music and gags. Never just recolour an old one.
+3. Write epN.py and audioN.py, draw 10-14 stills, look at them and fix overlaps, cut-off words and odd poses.
+4. Render in two halves in parallel, join with -c copy, add the sound, look at frames from the finished file.
+5. Save as videos/NNN-title.mp4, add the row below, commit, push to main.
+6. Upload with Zapier (YouTube, upload_video) from the raw.githubusercontent.com link, made_for_kids true.
+
+## Content rules
+Original characters, melodies and stories only. No known characters, brands, songs or real people.
+Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no calls to buy or subscribe.
+
+## Episodes
+| No. | Title | Theme | Setting | YouTube id |
+|---|---|---|---|---|
+| 1 | Plip finds colors! | colours | grey meadow turns colourful | KMFntgLxZv4 |
+| 2 | Plip counts stars! | numbers 1-5, bedtime | night meadow | w-u02bY2RaE |
+
+## Ideas, alternate between the kinds
+Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
+Stories: the lost hat, duck learns to share, frog is afraid of rain, a birthday surprise, building a boat.
+Funny, no words: hiccups, bouncing too high, the sticky honey, the shadow that dances back.
+Bedtime: the sleepy train, clouds as pillows, the moon's lullaby.
