@@ -30,7 +30,7 @@ def lp(x,k): return np.convolve(x,np.ones(k)/k,'same')
 def splash():
     t=T(.7);return fade(lp(rng.normal(0,1,len(t)),9)*np.exp(-7*t),.004)*1.4+np.pad(sweep(300,900,.25),(0,len(t)-int(.25*SR)))*.5
 def spray(d):
-    t=T(d);return fade(lp(rng.normal(0,1,len(t)),5)*(.7+.3*np.sin(2*np.pi*9*t)),.08,.25)*.6
+    t=T(d);return fade(lp(rng.normal(0,1,len(t)),5)*(.7+.3*np.sin(2*np.pi*9*t)),min(.08,d*.2),min(.25,d*.6))*.6
 def quack():
     t=T(.2);p=2*np.pi*np.cumsum(330-120*t/.2)/SR;x=sum(np.sin(k*p)/k**.6*np.exp(-((k*280-1150)/650)**2) for k in range(1,14));return fade(x*np.sin(np.pi*t/.2)**.5,.01)*.45
 def ribbit(a):
