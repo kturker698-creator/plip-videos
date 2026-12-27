@@ -10,6 +10,13 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 
 - ep3.py / audio3.py: episode 3. Reusable: digger(), truck(), crane(), tower(), slide(), cone(), helmet(), hero() (Plip with hard hat).
 
+- ep4.py: kitchen(), table(), oven(), cake(), chef(), party(). ep5.py: rocket(), astro(), planet(), moonie(). ep6.py: picnic scene, group slapstick.
+- run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
+
+## Publishing
+Three episodes a day, at 18:00, 19:00 and 20:00 Europe/Berlin, produced ahead and scheduled on YouTube with publishAt.
+18:00 adventure and vehicles, 19:00 learning or funny, 20:00 calm or bedtime. Correct English on screen, always.
+
 ## Franchise
 Plip & Friends is one brand with many worlds. The same friends try new jobs and places, so each world can become a mini series.
 Worlds: construction site (digger, dump truck, crane, road roller, cement mixer), fire station, farm and tractor, trains,
@@ -39,6 +46,9 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 1 | Plip finds colors! | colours | grey meadow turns colourful | KMFntgLxZv4 |
 | 2 | Plip counts stars! | numbers 1-5, bedtime | night meadow | w-u02bY2RaE |
 | 3 | Plip builds a playground! | digger, dump truck, crane, teamwork | construction site | tt1VLV8ff7A |
+| 4 | Plip bakes a birthday cake! | count 1-3, baking, surprise | kitchen | htjsgZ2bssQ |
+| 5 | Plip flies to the moon! | countdown 5-1, rocket, new friend Moonie | launch pad, space, moon | EP5ID |
+| 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | EP6ID |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
