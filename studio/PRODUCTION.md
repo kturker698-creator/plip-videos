@@ -36,6 +36,7 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
 4. Render in two halves in parallel, join with -c copy, add the sound, look at frames from the finished file.
 5. Save as videos/NNN-title.mp4, add the row below, commit, push to main.
 6. Upload with Zapier (YouTube, upload_video) from the raw.githubusercontent.com link, made_for_kids true.
+   A 429 error on upload can last until about 09:00 Europe/Berlin. Check the uploads playlist, wait, then try again (seen on 28 Dec 2026).
 
 ## Content rules
 Original characters, melodies and stories only. No known characters, brands, songs or real people.
@@ -50,7 +51,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 4 | Plip bakes a birthday cake! | count 1-3, baking, surprise | kitchen | htjsgZ2bssQ |
 | 5 | Plip flies to the moon! | countdown 5-1, rocket, new friend Moonie | launch pad, space, moon | yV-yr1mHbZo |
 | 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | t0rvZHj7cJM |
-| 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | (upload pending) |
+| 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | jqLpO23c-bE |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
