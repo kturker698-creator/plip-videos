@@ -11,6 +11,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep3.py / audio3.py: episode 3. Reusable: digger(), truck(), crane(), tower(), slide(), cone(), helmet(), hero() (Plip with hard hat).
 
 - ep4.py: kitchen(), table(), oven(), cake(), chef(), party(). ep5.py: rocket(), astro(), planet(), moonie(). ep6.py: picnic scene, group slapstick.
+- ep7.py: firetruck(), ladder(), station(), kitten(), tree(), house(), pal() (any friend with fire helmet), iris() (scene change). audio7.py: wee() (soft siren), meow(), engine().
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
 ## Publishing
@@ -49,6 +50,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 4 | Plip bakes a birthday cake! | count 1-3, baking, surprise | kitchen | htjsgZ2bssQ |
 | 5 | Plip flies to the moon! | countdown 5-1, rocket, new friend Moonie | launch pad, space, moon | yV-yr1mHbZo |
 | 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | t0rvZHj7cJM |
+| 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | (upload pending) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
