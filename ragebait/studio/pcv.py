@@ -70,9 +70,11 @@ def frame(c,t):
     # hook
     if t<T0:
         d=P(t,0,.18);sh=16*max(0,1-t/.45);c.translate(sh*S(t*85),sh*S(t*70))
-        word1(c,"DEUTSCHLAND STREITET:",540,560,56,GOLD,k=pop(t,.0,T0) if t>.05 else 1)
-        word1(c,Q[0],540,760,230,W1,k=pop(t,-.3,T0));word1(c,Q[1],540,980,170,W1,k=pop(t,.12,T0),maxw=940)
-        word1(c,"PRO",235,1210,96,BLUE,k=pop(t,.9,T0));word1(c,"oder",432,1210,56,W1,k=pop(t,1.05,T0));word1(c,"CONTRA?",745,1210,96,ORA,k=pop(t,1.2,T0));c.restore();return
+        k=1-sm(P(t,T0-.12,T0));z=1+.02*S(t*5)
+        el(c,540,820,560,560,(.10,.12,.30),.55)
+        word1(c,"DEUTSCHLAND STREITET:",540,560,56,GOLD,k=k)
+        word1(c,Q[0],540,760,230,W1,k=k*z);word1(c,Q[1],540,980,170,W1,k=k*z,maxw=940)
+        word1(c,"PRO",235,1210,96,BLUE,k=k);word1(c,"oder",424,1210,48,W1,k=k);word1(c,"CONTRA?",752,1210,94,ORA,k=k);c.restore();return
     word1(c,"Böller verbieten?",490,235,88,W1,maxw=860)
     i=max(j for j in range(6) if t>=TS[j]) if t<TE else 6;end=t>=TE
     for side,y,col,lab in((0,370,BLUE,"PRO"),(1,1010,ORA,"CONTRA")):
@@ -103,6 +105,6 @@ def frame(c,t):
     if end and t>TE+OV-.05:
         f=sm(P(t,TE+OV-.05,TE+OV+.15));c.set_source_rgba(.03,.03,.09,.93*f);c.paint()
         word1(c,"Entscheide du!",540,700,150,GOLD,k=pop(t,TE+OV),maxw=900);word1(c,"Und teile es in den",540,890,86,W1,k=pop(t,TE+UV),maxw=880);word1(c,"KOMMENTAREN",540,1010,124,W1,k=pop(t,TE+UV+.55)*(1+.03*S(t*8)),maxw=880)
-        word1(c,"PRO",235,1200,100,BLUE,k=pop(t,TE+UV+1.0));word1(c,"oder",432,1200,56,W1,k=pop(t,TE+UV+1.1));word1(c,"CONTRA",735,1200,100,ORA,k=pop(t,TE+UV+1.2))
+        word1(c,"PRO",235,1200,100,BLUE,k=pop(t,TE+UV+1.0));word1(c,"oder",424,1200,48,W1,k=pop(t,TE+UV+1.1));word1(c,"CONTRA",735,1200,100,ORA,k=pop(t,TE+UV+1.2))
     c.restore()
 if __name__=="__main__": run.main(frame,A)
