@@ -28,7 +28,7 @@ Rotate worlds. Bring vehicles and machines often, and return to a popular world 
 Vehicles are invented designs without logos or faces, and must not resemble known series.
 
 ## Format
-1080x1920, 30 fps, 30-45 s, H.264 + AAC, original music. Keep words above y=650 and inside 900 px width.
+1080x1920, 30 fps, 15-30 s (episodes 1-9 were 36-42 s), H.264 + AAC, original music. Keep words above y=650 and inside 900 px width.
 Keep the main action between y=650 and y=1700. Music around -16 LUFS.
 
 ## Steps
@@ -42,6 +42,20 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
    Upload was throttled again on 28 Dec 2026 from about 12:45 Berlin, after 2 uploads that day.
    Episode 9 is finished but not uploaded yet. Its own session uploads and schedules it on 29 Dec 2026 at 09:20 Berlin.
    Other runs: do not upload episode 9, and treat 29 Dec 2026 20:00 as taken.
+
+## What gets views (research of 28 Dec 2026, owner asked to follow trends)
+Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend sites (scrollsonar.com, yotrends.ai, sociavault.com). A sample, not proof.
+- Length: 13 of the 15 most viewed kids videos in the sample were 30 s or shorter. New episodes: 15-30 s.
+- Start: something happens in the first 2 seconds (a question, a surprise, a problem). No slow title intro.
+- Join in: guessing, spot the mistake and counting with a twist do very well. The 19:00 episode is always a guessing game or a surprise.
+- Strong topics: good habits told as a joke (stinky socks 10.2M), counting with a surprise (8.7M), guess the fruit (7.4M), what is missing (5.1M), ABC train (4.9M).
+- Strong on TikTok: cute animals, funny cats, fruit as characters, baking, satisfying things, snow and little vehicles.
+- The topic alone is not enough: small channels with the same topics had 10-20 views. Hook, pace and quality decide.
+- Check current trends before choosing a topic (web search plus YouTube search with order=viewCount, last 14 days). Take the theme or format only, never someone's story, characters, songs or design.
+- YouTube does not run ads on videos that show characters in distress for shock. Keep it kind.
+- TikTok hashtags: #fyp #kids #toddler TOPIC #plipandfriends. Hashtags help only a little.
+- Buffer shows 0 views for TikTok even after publishing, because it does not refresh. Do not treat that as the real number.
+Next ideas: "Who is hiding?" (guess the animal by its tail), "Count to 5... but wait!" (the kitten of episode 7 interrupts), "Stinky socks!" (Frog does not want to change his socks).
 
 ## Content rules
 Original characters, melodies and stories only. No known characters, brands, songs or real people.
