@@ -39,6 +39,9 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
 5. Save as videos/NNN-title.mp4, add the row below, commit, push to main.
 6. Upload with Zapier (YouTube, upload_video) from the raw.githubusercontent.com link, made_for_kids true.
    A 429 error on upload can last until about 09:00 Europe/Berlin. Check the uploads playlist, wait, then try again (seen on 28 Dec 2026).
+   Upload was throttled again on 28 Dec 2026 from about 12:45 Berlin, after 2 uploads that day.
+   Episode 9 is finished but not uploaded yet. Its own session uploads and schedules it on 29 Dec 2026 at 09:20 Berlin.
+   Other runs: do not upload episode 9, and treat 29 Dec 2026 20:00 as taken.
 
 ## Content rules
 Original characters, melodies and stories only. No known characters, brands, songs or real people.
@@ -55,7 +58,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | t0rvZHj7cJM |
 | 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | jqLpO23c-bE |
 | 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | xz5bFfQCpD4 |
-| 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | (upload pending) |
+| 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | (upload pending, slot 29 Dec 2026 20:00 reserved) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
