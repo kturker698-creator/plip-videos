@@ -13,6 +13,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep4.py: kitchen(), table(), oven(), cake(), chef(), party(). ep5.py: rocket(), astro(), planet(), moonie(). ep6.py: picnic scene, group slapstick.
 - ep7.py: firetruck(), ladder(), station(), kitten(), tree(), house(), pal() (any friend with fire helmet), iris() (scene change). audio7.py: wee() (soft siren), meow(), engine().
 - ep8.py: jungle(), palm(), fern(), volcano(), egg() (whole, top, bottom, cracks), bigd() (long neck dinosaur Bo), dot() (tiny horned dinosaur Dot), exhat(), pal8() (friends with explorer hats), heart(). audio8.py: tom() (hand drum), roar(), peep(), giggle().
+- ep9.py: engine(), wagon() (bed wagons), sheep() (steam puff sheep), pillow(), quilt(), teddy(), lamp(), snowtree(), hut(), moon() (crescent), aurora(), platform(), dream() (Dream Station), key()/cam() (key framed side scrolling camera). audio9.py: 6/8 lullaby with box_() (music box), pad(), chuff(), toot(), yawn(), baa(). Sound was joined with plain volume + limiter instead of loudnorm, which made the first note too loud.
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
 ## Publishing
@@ -54,9 +55,10 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | t0rvZHj7cJM |
 | 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | jqLpO23c-bE |
 | 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | xz5bFfQCpD4 |
+| 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | (upload pending) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
 Stories: the lost hat, duck learns to share, frog is afraid of rain, a birthday surprise, building a boat.
 Funny, no words: hiccups, bouncing too high, the sticky honey, the shadow that dances back.
-Bedtime: the sleepy train, clouds as pillows, the moon's lullaby.
+Bedtime: clouds as pillows, the moon's lullaby.
