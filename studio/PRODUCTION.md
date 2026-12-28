@@ -53,7 +53,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 5 | Plip flies to the moon! | countdown 5-1, rocket, new friend Moonie | launch pad, space, moon | yV-yr1mHbZo |
 | 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | t0rvZHj7cJM |
 | 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | jqLpO23c-bE |
-| 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | (pending) |
+| 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | xz5bFfQCpD4 |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
