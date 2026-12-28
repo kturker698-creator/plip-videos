@@ -12,6 +12,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 
 - ep4.py: kitchen(), table(), oven(), cake(), chef(), party(). ep5.py: rocket(), astro(), planet(), moonie(). ep6.py: picnic scene, group slapstick.
 - ep7.py: firetruck(), ladder(), station(), kitten(), tree(), house(), pal() (any friend with fire helmet), iris() (scene change). audio7.py: wee() (soft siren), meow(), engine().
+- ep8.py: jungle(), palm(), fern(), volcano(), egg() (whole, top, bottom, cracks), bigd() (long neck dinosaur Bo), dot() (tiny horned dinosaur Dot), exhat(), pal8() (friends with explorer hats), heart(). audio8.py: tom() (hand drum), roar(), peep(), giggle().
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
 ## Publishing
@@ -52,6 +53,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 5 | Plip flies to the moon! | countdown 5-1, rocket, new friend Moonie | launch pad, space, moon | yV-yr1mHbZo |
 | 6 | Plip has the hiccups! | funny, slapstick | picnic by the pond | t0rvZHj7cJM |
 | 7 | Plip drives a fire truck! | fire truck, kitten rescue, stop and go, teamwork | fire station, town street, big tree | jqLpO23c-bE |
+| 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | (pending) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
