@@ -26,13 +26,14 @@ def crate(c):
 def euro(c):
     el(c,5,8,78,78,(.60,.42,.05));el(c,0,0,78,78,(1,.80,.22));el(c,0,0,62,62,(.98,.70,.12));word1(c,"€",0,2,96,W1,0)
 Q=("BÖLLER","VERBIETEN?")
+HEAD="Böller verbieten?";SHORT=(("775 Augenverletzungen","2.170 Tonnen Feinstaub","Panik bei Tieren"),("Tradition und Freiheit","Sorge: Schwarzmarkt","200 Mio. € Umsatz"))
 ARG=[(0,eye,"775 Augenverletzungen","letztes Silvester","Quelle: Dt. Ophthalmologische Gesellschaft, 2025/26"),
      (1,rocket,"Tradition und","persönliche Freiheit","Argument: Bundesverband Pyrotechnik (BVPK)"),
      (0,dust,"Rund 2.170 Tonnen","Feinstaub im Jahr","Quelle: Umweltbundesamt, Feuerwerk gesamt"),
      (1,crate,"Mehr illegale Böller","vom Schwarzmarkt","Warnung: Verband der pyrotechnischen Industrie"),
      (0,paw,"Panik bei Haustieren","und Wildtieren","Quelle: Umweltbundesamt"),
      (1,euro,"Über 200 Mio. € Umsatz","hängen im Jahr daran","Angabe: Bundesverband Pyrotechnik (BVPK)")]
-import json;_j=json.load(open('tl.json'));TS=_j['TS'];TE=_j['TE'];DUR=_j['D'];T0=TS[0];OV=_j['E']-.06-TE;UV=_j['U']-.04-TE
+import json,os;_j=json.load(open(os.environ.get('TL','tl.json')));TS=_j['TS'];TE=_j['TE'];DUR=_j['D'];T0=TS[0];OV=_j['E']-.06-TE;UV=_j['U']-.04-TE
 def word1(c,s,x,y,size,col=W1,sw=.15,k=1,maxw=900,bold=1,al=1):
     if k<=.01:return
     c.save();c.select_font_face("Montserrat",0,bold);c.set_font_size(size);w=c.text_extents(s)[4]
@@ -73,9 +74,9 @@ def frame(c,t):
         k=1-sm(P(t,T0-.12,T0));z=1+.02*S(t*5)
         el(c,540,820,560,560,(.10,.12,.30),.55)
         word1(c,"DEUTSCHLAND STREITET:",540,560,56,GOLD,k=k)
-        word1(c,Q[0],540,760,230,W1,k=k*z);word1(c,Q[1],540,980,170,W1,k=k*z,maxw=940)
+        word1(c,Q[0],540,760,230,W1,k=k*z,maxw=940);word1(c,Q[1],540,980,170,W1,k=k*z,maxw=940)
         word1(c,"PRO",235,1210,96,BLUE,k=k);word1(c,"oder",424,1210,48,W1,k=k);word1(c,"CONTRA?",752,1210,94,ORA,k=k);c.restore();return
-    word1(c,"Böller verbieten?",490,235,88,W1,maxw=860)
+    word1(c,HEAD,490,235,88,W1,maxw=860)
     i=max(j for j in range(6) if t>=TS[j]) if t<TE else 6;end=t>=TE
     for side,y,col,lab in((0,370,BLUE,"PRO"),(1,1010,ORA,"CONTRA")):
         idx=[j for j in range(6) if ARG[j][0]==side and j<=i];act=1 if end or(i<6 and ARG[i][0]==side) else 0
@@ -92,7 +93,7 @@ def frame(c,t):
             word1(c,src,490,y+367,27,(.88,.90,.97),0,k=1 if t>a0+.25 else 0,maxw=830)
             c.pop_group_to_source();c.paint_with_alpha(al)
         elif end:
-            mine=[q for q in ARG if q[0]==side];short=(("775 Augenverletzungen","2.170 Tonnen Feinstaub","Panik bei Tieren"),("Tradition und Freiheit","Sorge: Schwarzmarkt","200 Mio. € Umsatz"))[side]
+            mine=[q for q in ARG if q[0]==side];short=SHORT[side]
             for q,s in enumerate(short): word1(c,s,490,y+112+92*q,60,W1,k=pop(t,TE+.1+.1*q),maxw=800)
         c.restore();c.restore()
     # tug bar between the panels: no numbers, it is not a poll
