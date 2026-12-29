@@ -15,6 +15,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep8.py: jungle(), palm(), fern(), volcano(), egg() (whole, top, bottom, cracks), bigd() (long neck dinosaur Bo), dot() (tiny horned dinosaur Dot), exhat(), pal8() (friends with explorer hats), heart(). audio8.py: tom() (hand drum), roar(), peep(), giggle().
 - ep9.py: engine(), wagon() (bed wagons), sheep() (steam puff sheep), pillow(), quilt(), teddy(), lamp(), snowtree(), hut(), moon() (crescent), aurora(), platform(), dream() (Dream Station), key()/cam() (key framed side scrolling camera). audio9.py: 6/8 lullaby with box_() (music box), pad(), chuff(), toot(), yawn(), baa(). Sound was joined with plain volume + limiter instead of loudnorm, which made the first note too loud.
 - ep10.py: plow() (snow plow, driver optional), beanie(), pal10() (friends with bobble hats), cottage(), pine(), snowball(), snowplip() (giant snow Plip), chunks() (flying snow), whiteout() (snow scene change), st() (drive table: truck, ball, size, turn). audio10.py: F major polka with pluck lead, sleigh(), motor(), scrape(), beep(), snow().
+- ep11.py: pig(), cow(), rooster(), elephant() (trunk lift 0-1, bez(trunkp(up),1) is the trunk tip), elebum(), curly()/cowtail()/tinytail(), bale(), sheet(), ghost() (Plip under a sheet), tractor(), barn with swinging doors (in frame()), CAM (key framed side scrolling farm). audio11.py: G major hoedown with banjo(), voice() (formant singer), oink(), moo(), crow(), trumpet(), whistle(), hay(). Tip: never scale to exactly 0, cairo stops with an invalid matrix.
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
 ## Publishing
@@ -56,7 +57,7 @@ Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend 
 - YouTube does not run ads on videos that show characters in distress for shock. Keep it kind.
 - TikTok hashtags: #fyp #kids #toddler TOPIC #plipandfriends. Hashtags help only a little.
 - Buffer shows 0 views for TikTok even after publishing, because it does not refresh. Do not treat that as the real number.
-Next ideas: "Who is hiding?" (guess the animal by its tail), "Count to 5... but wait!" (the kitten of episode 7 interrupts), "Stinky socks!" (Frog does not want to change his socks).
+Next ideas ("Who is hiding?" was made as episode 11): "Count to 5... but wait!" (the kitten of episode 7 interrupts), "Stinky socks!" (Frog does not want to change his socks).
 
 ## Content rules
 Original characters, melodies and stories only. No known characters, brands, songs or real people.
@@ -75,6 +76,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | xz5bFfQCpD4 |
 | 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | LQeA9L9ksS4 (29 Dec 2026 20:00) |
 | 10 | Plip drives a snow plow! | snow plow, big-bigger-huge, runaway snowball, friends become hat and nose of a giant snow Plip | snowy village road by day, slope, sky, village square | jk6XTbb31Lk (30 Dec 2026 18:00) |
+| 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | (upload pending) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
