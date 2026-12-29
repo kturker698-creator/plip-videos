@@ -76,7 +76,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 8 | Plip meets dinosaurs! | big and small, eggs, funny surprise, new friends Bo (big) and Dot (small) | dinosaur jungle with volcano | xz5bFfQCpD4 |
 | 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | LQeA9L9ksS4 (29 Dec 2026 20:00) |
 | 10 | Plip drives a snow plow! | snow plow, big-bigger-huge, runaway snowball, friends become hat and nose of a giant snow Plip | snowy village road by day, slope, sky, village square | jk6XTbb31Lk (30 Dec 2026 18:00) |
-| 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | (upload pending) |
+| 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | bWYpBBOb9_A (30 Dec 2026 19:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
