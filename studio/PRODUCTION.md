@@ -16,6 +16,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep9.py: engine(), wagon() (bed wagons), sheep() (steam puff sheep), pillow(), quilt(), teddy(), lamp(), snowtree(), hut(), moon() (crescent), aurora(), platform(), dream() (Dream Station), key()/cam() (key framed side scrolling camera). audio9.py: 6/8 lullaby with box_() (music box), pad(), chuff(), toot(), yawn(), baa(). Sound was joined with plain volume + limiter instead of loudnorm, which made the first note too loud.
 - ep10.py: plow() (snow plow, driver optional), beanie(), pal10() (friends with bobble hats), cottage(), pine(), snowball(), snowplip() (giant snow Plip), chunks() (flying snow), whiteout() (snow scene change), st() (drive table: truck, ball, size, turn). audio10.py: F major polka with pluck lead, sleigh(), motor(), scrape(), beep(), snow().
 - ep11.py: pig(), cow(), rooster(), elephant() (trunk lift 0-1, bez(trunkp(up),1) is the trunk tip), elebum(), curly()/cowtail()/tinytail(), bale(), sheet(), ghost() (Plip under a sheet), tractor(), barn with swinging doors (in frame()), CAM (key framed side scrolling farm). audio11.py: G major hoedown with banjo(), voice() (formant singer), oink(), moo(), crow(), trumpet(), whistle(), hay(). Tip: never scale to exactly 0, cairo stops with an invalid matrix.
+- ep12.py: octo() (little octopus, new friend), foot()/tent() (8 movable feet), sock() (striped, numbered), clamback()/clamfront() (shell bed), chest() (treasure chest), crab() (baby crab asleep in a sock), jelly() (lantern jellyfish), weed(), coral(), fish(), bigwhale() (side view). audio12.py: E flat major lullaby with kal() (kalimba), pad(), pops() (bubbles), shiver(), snore(), whalesong(). The socks climb the scale 1-7, the 8th note comes with the hug. Sound joined with alimiter (limit 0.84, level=false) instead of loudnorm: -16 LUFS.
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
 ## Publishing
@@ -77,6 +78,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | LQeA9L9ksS4 (29 Dec 2026 20:00) |
 | 10 | Plip drives a snow plow! | snow plow, big-bigger-huge, runaway snowball, friends become hat and nose of a giant snow Plip | snowy village road by day, slope, sky, village square | jk6XTbb31Lk (30 Dec 2026 18:00) |
 | 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | bWYpBBOb9_A (30 Dec 2026 19:00) |
+| 12 | Octopus has cold feet! | count to 8 with a twist, sharing, bedtime | underwater night: shell bed, treasure chest of socks, baby crab asleep in sock 8 | (30 Dec 2026 20:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
