@@ -44,6 +44,8 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
    A 429 error on upload can last until about 09:00 Europe/Berlin. Check the uploads playlist, wait, then try again (seen on 28 Dec 2026).
    Upload was throttled again on 28 Dec 2026 from about 12:45 Berlin, after 2 uploads that day.
    The next morning (29 Dec, about 09:00) uploads worked again.
+   29 Dec 2026, 12:45 and 12:55 Berlin: "throttled without retry" after 3 uploads that day (episodes 9, 10, 11). Episode 12 is finished but not uploaded yet.
+   Its slot 30 Dec 20:00 is reserved: the session that made it tries again on 30 Dec shortly after 09:00. Other runs take the next slot after it.
    29 Dec 2026: 429 at 08:47 Berlin, the same upload worked at 09:05. If the upload times out, check the playlist first, then wait.
 
 ## What gets views (research of 28 Dec 2026, owner asked to follow trends)
@@ -78,7 +80,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 9 | Plip drives the sleepy train! | bedtime words (pillow, blanket, teddy bear), night train, good night to each friend | snowy winter night, lake bridge, Dream Station | LQeA9L9ksS4 (29 Dec 2026 20:00) |
 | 10 | Plip drives a snow plow! | snow plow, big-bigger-huge, runaway snowball, friends become hat and nose of a giant snow Plip | snowy village road by day, slope, sky, village square | jk6XTbb31Lk (30 Dec 2026 18:00) |
 | 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | bWYpBBOb9_A (30 Dec 2026 19:00) |
-| 12 | Octopus has cold feet! | count to 8 with a twist, sharing, bedtime | underwater night: shell bed, treasure chest of socks, baby crab asleep in sock 8 | (30 Dec 2026 20:00) |
+| 12 | Octopus has cold feet! | count to 8 with a twist, sharing, bedtime | underwater night: shell bed, treasure chest of socks, baby crab asleep in sock 8 | upload pending (30 Dec 2026 20:00, slot RESERVED) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
