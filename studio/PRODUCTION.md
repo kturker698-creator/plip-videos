@@ -86,7 +86,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 12 | Octopus has cold feet! | count to 8 with a twist, sharing, bedtime | underwater night: shell bed, treasure chest of socks, baby crab asleep in sock 8 | lByWC06pmT4 (30 Dec 2026 20:00) |
 | 13 | What is under the MUD? | truck wash, guess what is hidden (duck, frog, ice cream truck), muddy again at the end (loop) | beach road, truck wash hall with brush, whale shower and dryer | cd8fsw2Zsq8 (31 Dec 2026 18:00) |
 | 14 | Guess the fruit! | guessing game: juice colour, then a glitter picture (banana, grapes, not a strawberry but a watermelon, not a blueberry but Plip); loops | lake at dusk with jetties, lanterns, juice boat, big Whale | RGJcXAT7vzc (31 Dec 2026 19:00) |
-| 15 | Shhh! Quiet fireworks! | New Year's Eve, being quiet and considerate, bedtime; Frog wants BOOM, the friends make silent fireworks (puff, glow, poof) | snowy hill above a village, baby hedgehog in a walnut cradle | (pending) (31 Dec 2026 20:00) |
+| 15 | Shhh! Quiet fireworks! | New Year's Eve, being quiet and considerate, bedtime; Frog wants BOOM, the friends make silent fireworks (puff, glow, poof) | snowy hill above a village, baby hedgehog in a walnut cradle | icHIFwd0CZo (31 Dec 2026 20:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
