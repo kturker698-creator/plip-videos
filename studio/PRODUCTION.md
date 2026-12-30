@@ -50,6 +50,8 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
    The next morning (29 Dec, about 09:00) uploads worked again.
    29 Dec 2026, 12:45 and 12:55 Berlin: "throttled without retry" after 3 uploads that day (episodes 9, 10, 11). The same upload worked on 30 Dec at 09:08.
    29 Dec 2026: 429 at 08:47 Berlin, the same upload worked at 09:05. If the upload times out, check the playlist first, then wait.
+   30 Dec 2026: all Instagram reels of 28 and 29 Dec have status "error" in Buffer ("lost authorization"). The owner was told to refresh the Instagram channel in Buffer.
+   Check with Buffer read action queue (tool buffer_new_queue_item, organizationId, channelId): it lists scheduled and failed posts. Failed posts were not posted again.
 
 ## What gets views (research of 28 Dec 2026, owner asked to follow trends)
 Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend sites (scrollsonar.com, yotrends.ai, sociavault.com). A sample, not proof.
