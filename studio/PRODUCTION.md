@@ -84,7 +84,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | bWYpBBOb9_A (30 Dec 2026 19:00) |
 | 12 | Octopus has cold feet! | count to 8 with a twist, sharing, bedtime | underwater night: shell bed, treasure chest of socks, baby crab asleep in sock 8 | lByWC06pmT4 (30 Dec 2026 20:00) |
 | 13 | What is under the MUD? | truck wash, guess what is hidden (duck, frog, ice cream truck), muddy again at the end (loop) | beach road, truck wash hall with brush, whale shower and dryer | cd8fsw2Zsq8 (31 Dec 2026 18:00) |
-| 14 | Guess the fruit! | guessing game: juice colour, then a glitter picture (banana, grapes, not a strawberry but a watermelon, not a blueberry but Plip); loops | lake at dusk with jetties, lanterns, juice boat, big Whale | upload pending (31 Dec 2026 19:00) |
+| 14 | Guess the fruit! | guessing game: juice colour, then a glitter picture (banana, grapes, not a strawberry but a watermelon, not a blueberry but Plip); loops | lake at dusk with jetties, lanterns, juice boat, big Whale | RGJcXAT7vzc (31 Dec 2026 19:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
