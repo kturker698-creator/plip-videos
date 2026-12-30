@@ -82,7 +82,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 10 | Plip drives a snow plow! | snow plow, big-bigger-huge, runaway snowball, friends become hat and nose of a giant snow Plip | snowy village road by day, slope, sky, village square | jk6XTbb31Lk (30 Dec 2026 18:00) |
 | 11 | Who is hiding on the farm? | guessing game: animals by their tails, hide and seek, tiny tail turns out to be an elephant | farm: hay bale, clothesline, fence, red barn | bWYpBBOb9_A (30 Dec 2026 19:00) |
 | 12 | Octopus has cold feet! | count to 8 with a twist, sharing, bedtime | underwater night: shell bed, treasure chest of socks, baby crab asleep in sock 8 | upload pending (30 Dec 2026 20:00, slot RESERVED) |
-| 13 | What is under the MUD? | truck wash, guess what is hidden (duck, frog, ice cream truck), muddy again at the end (loop) | beach road, truck wash hall with brush, whale shower and dryer | upload pending (31 Dec 2026 18:00) |
+| 13 | What is under the MUD? | truck wash, guess what is hidden (duck, frog, ice cream truck), muddy again at the end (loop) | beach road, truck wash hall with brush, whale shower and dryer | cd8fsw2Zsq8 (31 Dec 2026 18:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
