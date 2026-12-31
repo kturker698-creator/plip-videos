@@ -52,6 +52,7 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
    29 Dec 2026, 12:45 and 12:55 Berlin: "throttled without retry" after 3 uploads that day (episodes 9, 10, 11). The same upload worked on 30 Dec at 09:08.
    29 Dec 2026: 429 at 08:47 Berlin, the same upload worked at 09:05. If the upload times out, check the playlist first, then wait.
    30 Dec 2026: all Instagram reels of 28 and 29 Dec have status "error" in Buffer ("lost authorization"). The owner was told to refresh the Instagram channel in Buffer.
+   31 Dec 2026: 429 at 08:46 Berlin, the same upload worked at 09:07.
    Check with Buffer read action queue (tool buffer_new_queue_item, organizationId, channelId): it lists scheduled and failed posts. Failed posts were not posted again.
    31 Dec 2026: the three reels of 30 Dec failed with the same error.
 
@@ -92,7 +93,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 13 | What is under the MUD? | truck wash, guess what is hidden (duck, frog, ice cream truck), muddy again at the end (loop) | beach road, truck wash hall with brush, whale shower and dryer | cd8fsw2Zsq8 (31 Dec 2026 18:00) |
 | 14 | Guess the fruit! | guessing game: juice colour, then a glitter picture (banana, grapes, not a strawberry but a watermelon, not a blueberry but Plip); loops | lake at dusk with jetties, lanterns, juice boat, big Whale | RGJcXAT7vzc (31 Dec 2026 19:00) |
 | 15 | Shhh! Quiet fireworks! | New Year's Eve, being quiet and considerate, bedtime; Frog wants BOOM, the friends make silent fireworks (puff, glow, poof) | snowy hill above a village, baby hedgehog in a walnut cradle | icHIFwd0CZo (31 Dec 2026 20:00) |
-| 16 | Where is the TREASURE? | pirate ship, X marks the spot; the island giggles when Plip digs, it is a giant turtle with an itchy spot; baby turtle wants a scratch too | sunny sea, pirate ship, treasure island with palm tree | (1 Jan 2027 18:00) |
+| 16 | Where is the TREASURE? | pirate ship, X marks the spot; the island giggles when Plip digs, it is a giant turtle with an itchy spot; baby turtle wants a scratch too | sunny sea, pirate ship, treasure island with palm tree | guvdiGc2zcQ (1 Jan 2027 18:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
