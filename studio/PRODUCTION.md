@@ -22,6 +22,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep15.py: hedgie() (baby hedgehog, eyes shut to wide open, firework reflections, yawn), cradle() (rocking walnut shell with blanket), drum()/stick(), pufflower() (giant winter dandelion), jar() (fireflies), bloom() (slow silent fireworks: 0 dandelion, 1 firefly heart, 2 snowflake, 3 daisy), snowhill() (night hill above a village), CAM (zoom camera), lids() (friends fall asleep). audio15.py: whispered waltz in D major, 100 bpm, with harp(), cel() (celesta), flute(), air(), shh(), rise(). Sound: volume -4 dB + alimiter = -16 LUFS.
 - ep16.py: ship() (pirate ship with crew), hat() (pirate hat), crew() (any friend with hat, tool, squash), turtle() (island cover 0-1, head, moods, kicking flipper, also as baby), palmtree(), spade(), chest(), coin(), swell() (sea layers), cam() (follows the ship, then zooms). audio16.py: 6/8 pirate shanty in D major with accordion(), whistle6(), tomd() (frame drum), laugh()/formant() (ha ha voice), dighit(), scritch(), coins(), rumble(). Sound: alimiter (limit 0.84, level=false) = -16.7 LUFS.
 - ep17.py: room() (evening living room, 4 zones: table, fireplace, bookshelf, armchair), cookie() with bites (nibble(), BIG), mouse() (mama and babies, scarf colour, hold), sleuth() (Plip with checked cap), lens() (magnifying glass: print, bite or huge eye), mprint()/fprint() (foot prints), armchair(), blanket() (wiggling lump), dark overlay with eyesd() (only eyes), messy() (crumbs on a face), crunch(). audio17.py: swing detective jazz in D minor with vib(), walk() (double bass), brush(), ride(), snap(), wah() (muted trumpet), crunch(), squeak(), click(). Sound: AF="volume=-1.4dB,alimiter=limit=0.84:level=false" ./build.sh ... = -16.1 LUFS (build.sh now takes the sound filter from AF).
+- ep18.py: dragon() (big dragon Toasty, new friend: jaw 0-1, teeth clean one by one, moods, puffed cheeks, sleepy eyelids), body(), arm()/paw(), brush() (giant toothbrush, bristles up or down), tube() (toothpaste), cup(), foam(), nightcap(), pal18() (friends with nightcaps), bub() (soap bubble, friends can sit in it), castle() (tower terrace at night, lanterns, rug). audio18.py: castle dance in G with lute(), rec() (recorder), drum18(), jing(), scrubs(), ting(), blurp(). Sound: AF="volume=-2.6dB,alimiter=limit=0.84:level=false" = -15.9 LUFS.
 - sheet.sh: contact sheet of stills (sheet.sh epN.py out.png t1 t2 ...).
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
@@ -71,6 +72,7 @@ Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend 
 - Buffer shows 0 views for TikTok even after publishing, because it does not refresh. Do not treat that as the real number.
 31 Dec 2026: YouTube search (vehicles, last 14 days) shows guess the vehicle, counting boats, construction trucks. TikTok trend searches gave nothing specific for kids.
 31 Dec 2026 (second check): YouTube search "kids guess game" shows guess the juice, fruit, sound, weather and baby animals by their shadow. Guessing formats stay strong.
+31 Dec 2026 (third check): YouTube search "bedtime" shows brushing teeth, good versus bad habits, tidying up toys, bath time. TikTok searches gave nothing specific for kids.
 Next ideas ("Who is hiding?" was made as episode 11): "Count to 5... but wait!" (the kitten of episode 7 interrupts), "Stinky socks!" (Frog does not want to change his socks).
 
 ## Content rules
@@ -97,6 +99,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 15 | Shhh! Quiet fireworks! | New Year's Eve, being quiet and considerate, bedtime; Frog wants BOOM, the friends make silent fireworks (puff, glow, poof) | snowy hill above a village, baby hedgehog in a walnut cradle | icHIFwd0CZo (31 Dec 2026 20:00) |
 | 16 | Where is the TREASURE? | pirate ship, X marks the spot; the island giggles when Plip digs, it is a giant turtle with an itchy spot; baby turtle wants a scratch too | sunny sea, pirate ship, treasure island with palm tree | guvdiGc2zcQ (1 Jan 2027 18:00) |
 | 17 | Who ate the COOKIE? | detective guessing game: lights out, crunch, clues (tiny foot prints, tiny bites), Frog and Duck are too big, mice under the blanket; say sorry and share | cosy living room on a snowy evening | gPH3d2s4-NY (1 Jan 2027 19:00) |
+| 18 | The dragon forgot to brush his teeth! | brushing teeth (top, bottom, tongue, rinse), stinky yawn becomes minty bubbles, new friend Toasty the dragon, bedtime | castle tower terrace at night | planned 1 Jan 2027 20:00 |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
