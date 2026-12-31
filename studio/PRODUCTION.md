@@ -20,6 +20,7 @@ Original 2D cartoon Shorts for ages 2-8. On-screen English words, no voice-over.
 - ep13.py: truckbody() (ice cream truck with hatch and cab), blobs() (coat of mud or foam around the truck, clipped at the wash station), lump() (mud lump with blinking eyes), brush() (spinning wash brush), tub()/shower() (whale shower), horn()/wind() (dryer), icecream(), washhall(), beach backdrop(), umbrella(), puddle(), mudwave() (mud scene change). The last picture matches the first, so the Short loops. audio13.py: funk with slap(), clav(), brass(), snare(), scrub(), water(), blow(), splat(), bpop(). Sound: volume -1.2 dB + alimiter = about -16 LUFS.
 - ep14.py: bigw() (Whale from the front, puffing cheeks, moods suck/strain/joy), juiceboat() (toy boat with glass and straw), banana()/grapes()/melon(), dots()/picture() (turns any drawing into flying light dots, then reveals it), lake() (dusk lake), jetty(), lantern(), fountain(). audio14.py: steel pan calypso with pan_(), roll(), conga(), cowbell(), slurp(), gulp(), geyser(), sparkle(). Sound joined with alimiter (limit 0.84, level=false): -16 LUFS. blink() repeats every 2.6 s so a 26 s loop fits.
 - ep15.py: hedgie() (baby hedgehog, eyes shut to wide open, firework reflections, yawn), cradle() (rocking walnut shell with blanket), drum()/stick(), pufflower() (giant winter dandelion), jar() (fireflies), bloom() (slow silent fireworks: 0 dandelion, 1 firefly heart, 2 snowflake, 3 daisy), snowhill() (night hill above a village), CAM (zoom camera), lids() (friends fall asleep). audio15.py: whispered waltz in D major, 100 bpm, with harp(), cel() (celesta), flute(), air(), shh(), rise(). Sound: volume -4 dB + alimiter = -16 LUFS.
+- ep16.py: ship() (pirate ship with crew), hat() (pirate hat), crew() (any friend with hat, tool, squash), turtle() (island cover 0-1, head, moods, kicking flipper, also as baby), palmtree(), spade(), chest(), coin(), swell() (sea layers), cam() (follows the ship, then zooms). audio16.py: 6/8 pirate shanty in D major with accordion(), whistle6(), tomd() (frame drum), laugh()/formant() (ha ha voice), dighit(), scritch(), coins(), rumble(). Sound: alimiter (limit 0.84, level=false) = -16.7 LUFS.
 - sheet.sh: contact sheet of stills (sheet.sh epN.py out.png t1 t2 ...).
 - run.py (command line), synth.py (Song class: band, put, save) and build.sh (render, join, sound) are the tools for new episodes. See audio5.py.
 
@@ -52,6 +53,7 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
    29 Dec 2026: 429 at 08:47 Berlin, the same upload worked at 09:05. If the upload times out, check the playlist first, then wait.
    30 Dec 2026: all Instagram reels of 28 and 29 Dec have status "error" in Buffer ("lost authorization"). The owner was told to refresh the Instagram channel in Buffer.
    Check with Buffer read action queue (tool buffer_new_queue_item, organizationId, channelId): it lists scheduled and failed posts. Failed posts were not posted again.
+   31 Dec 2026: the three reels of 30 Dec failed with the same error.
 
 ## What gets views (research of 28 Dec 2026, owner asked to follow trends)
 Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend sites (scrollsonar.com, yotrends.ai, sociavault.com). A sample, not proof.
@@ -65,6 +67,7 @@ Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend 
 - YouTube does not run ads on videos that show characters in distress for shock. Keep it kind.
 - TikTok hashtags: #fyp #kids #toddler TOPIC #plipandfriends. Hashtags help only a little.
 - Buffer shows 0 views for TikTok even after publishing, because it does not refresh. Do not treat that as the real number.
+31 Dec 2026: YouTube search (vehicles, last 14 days) shows guess the vehicle, counting boats, construction trucks. TikTok trend searches gave nothing specific for kids.
 Next ideas ("Who is hiding?" was made as episode 11): "Count to 5... but wait!" (the kitten of episode 7 interrupts), "Stinky socks!" (Frog does not want to change his socks).
 
 ## Content rules
@@ -89,6 +92,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 13 | What is under the MUD? | truck wash, guess what is hidden (duck, frog, ice cream truck), muddy again at the end (loop) | beach road, truck wash hall with brush, whale shower and dryer | cd8fsw2Zsq8 (31 Dec 2026 18:00) |
 | 14 | Guess the fruit! | guessing game: juice colour, then a glitter picture (banana, grapes, not a strawberry but a watermelon, not a blueberry but Plip); loops | lake at dusk with jetties, lanterns, juice boat, big Whale | RGJcXAT7vzc (31 Dec 2026 19:00) |
 | 15 | Shhh! Quiet fireworks! | New Year's Eve, being quiet and considerate, bedtime; Frog wants BOOM, the friends make silent fireworks (puff, glow, poof) | snowy hill above a village, baby hedgehog in a walnut cradle | icHIFwd0CZo (31 Dec 2026 20:00) |
+| 16 | Where is the TREASURE? | pirate ship, X marks the spot; the island giggles when Plip digs, it is a giant turtle with an itchy spot; baby turtle wants a scratch too | sunny sea, pirate ship, treasure island with palm tree | (1 Jan 2027 18:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
