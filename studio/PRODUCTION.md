@@ -99,7 +99,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 15 | Shhh! Quiet fireworks! | New Year's Eve, being quiet and considerate, bedtime; Frog wants BOOM, the friends make silent fireworks (puff, glow, poof) | snowy hill above a village, baby hedgehog in a walnut cradle | icHIFwd0CZo (31 Dec 2026 20:00) |
 | 16 | Where is the TREASURE? | pirate ship, X marks the spot; the island giggles when Plip digs, it is a giant turtle with an itchy spot; baby turtle wants a scratch too | sunny sea, pirate ship, treasure island with palm tree | guvdiGc2zcQ (1 Jan 2027 18:00) |
 | 17 | Who ate the COOKIE? | detective guessing game: lights out, crunch, clues (tiny foot prints, tiny bites), Frog and Duck are too big, mice under the blanket; say sorry and share | cosy living room on a snowy evening | gPH3d2s4-NY (1 Jan 2027 19:00) |
-| 18 | The dragon forgot to brush his teeth! | brushing teeth (top, bottom, tongue, rinse), stinky yawn becomes minty bubbles, new friend Toasty the dragon, bedtime | castle tower terrace at night | planned 1 Jan 2027 20:00 |
+| 18 | The dragon forgot to brush his teeth! | brushing teeth (top, bottom, tongue, rinse), stinky yawn becomes minty bubbles, new friend Toasty the dragon, bedtime | castle tower terrace at night | BYPSw4JAnIk (1 Jan 2027 20:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
