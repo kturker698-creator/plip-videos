@@ -58,6 +58,7 @@ Keep the main action between y=650 and y=1700. Music around -16 LUFS.
    31 Dec 2026: 429 at 08:46 Berlin, the same upload worked at 09:07.
    Check with Buffer read action queue (tool buffer_new_queue_item, organizationId, channelId): it lists scheduled and failed posts. Failed posts were not posted again.
    31 Dec 2026: the three reels of 30 Dec failed with the same error.
+   1 Jan 2027: the three reels of 31 Dec failed too (12 failed reels since 28 Dec). A YouTube upload at 08:45 Berlin worked at once.
 
 ## What gets views (research of 28 Dec 2026, owner asked to follow trends)
 Sources: YouTube API (most viewed kids Shorts, 14-28 Dec 2026) and TikTok trend sites (scrollsonar.com, yotrends.ai, sociavault.com). A sample, not proof.
@@ -103,7 +104,7 @@ Nothing scary, violent, dangerous to copy, or flashing quickly. No ads and no ca
 | 16 | Where is the TREASURE? | pirate ship, X marks the spot; the island giggles when Plip digs, it is a giant turtle with an itchy spot; baby turtle wants a scratch too | sunny sea, pirate ship, treasure island with palm tree | guvdiGc2zcQ (1 Jan 2027 18:00) |
 | 17 | Who ate the COOKIE? | detective guessing game: lights out, crunch, clues (tiny foot prints, tiny bites), Frog and Duck are too big, mice under the blanket; say sorry and share | cosy living room on a snowy evening | gPH3d2s4-NY (1 Jan 2027 19:00) |
 | 18 | The dragon forgot to brush his teeth! | brushing teeth (top, bottom, tongue, rinse), stinky yawn becomes minty bubbles, new friend Toasty the dragon, bedtime | castle tower terrace at night | BYPSw4JAnIk (1 Jan 2027 20:00) |
-| 19 | The garbage truck ate BUNNY! | garbage truck, sorting paper, glass and food; two pink ears are only socks (Frog wears them), the truck burps, stinky Bunny gets a bath | morning street with sorting bins | pending (2 Jan 2027 18:00) |
+| 19 | The garbage truck ate BUNNY! | garbage truck, sorting paper, glass and food; two pink ears are only socks (Frog wears them), the truck burps, stinky Bunny gets a bath | morning street with sorting bins | 3fFtPwYClRA (2 Jan 2027 18:00) |
 
 ## Ideas, alternate between the kinds
 Learning: shapes in the sand, animal sounds, big and small, opposites, days of the week, fruit names.
